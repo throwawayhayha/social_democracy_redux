@@ -108,10 +108,9 @@ The DNVP is split, as what remains of its moderate wing refuses to vote against 
 
 @let_it_happen_braun
 on-arrival: spd_caretaker = 1
+go-to: reichstag_dissolved
 
 The vote succeeds, and our government has resigned. Chancellor [+ chancellor +] remains as the head of a caretaker government, but no longer has the power to enact new policies.
-
-New elections have been set for [+ next_election_month : month +] [+ next_election_year +].
 
 @let_it_happen25
 view-if: year < 1928
